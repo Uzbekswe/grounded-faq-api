@@ -62,7 +62,7 @@ curl http://127.0.0.1:8000/health/ready
 
 ## Data and indexing
 
-The public demo uses 48 fictional records in `data/demo/faqs.jsonl` (24 English and 24 Korean). `data/demo/source.jsonl` shows the small input contract accepted by the preparation command.
+The committed demo dataset contains 48 fictional records in `data/demo/faqs.jsonl` (24 English and 24 Korean). `data/demo/source.jsonl` shows the small input contract accepted by the preparation command.
 
 ```bash
 uv run grounded-faq-index validate data/demo/faqs.jsonl

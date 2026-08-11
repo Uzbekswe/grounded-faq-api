@@ -12,6 +12,7 @@ The acceptance targets are Recall@3 ≥ 0.85, MRR ≥ 0.75, and out-of-scope acc
 
 ## Verified local run
 
+- Run date: 2026-08-11 (Asia/Seoul)
 - Provider: Ollama
 - Chat model: `qwen3:1.7b`
 - Embedding model: `qwen3-embedding:0.6b`
