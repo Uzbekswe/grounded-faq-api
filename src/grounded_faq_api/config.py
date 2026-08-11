@@ -28,7 +28,7 @@ class Settings(BaseSettings):
     )
     top_k: int = Field(default=3, ge=1, le=10, validation_alias="TOP_K")
     similarity_threshold: float = Field(
-        default=0.35, ge=0, le=1, validation_alias="SIMILARITY_THRESHOLD"
+        default=0.50, ge=0, le=1, validation_alias="SIMILARITY_THRESHOLD"
     )
     session_ttl_hours: int = Field(default=24, ge=1, le=720, validation_alias="SESSION_TTL_HOURS")
     cookie_secure: bool = Field(default=False, validation_alias="COOKIE_SECURE")

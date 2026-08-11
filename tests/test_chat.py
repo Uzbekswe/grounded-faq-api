@@ -1,4 +1,5 @@
 import asyncio
+from datetime import UTC, datetime
 
 import pytest
 
@@ -9,7 +10,7 @@ from grounded_faq_api.chat import (
     OUT_OF_SCOPE_EN,
     OUT_OF_SCOPE_KO,
 )
-from grounded_faq_api.domain import Source
+from grounded_faq_api.domain import Message, Source
 from grounded_faq_api.providers import DeterministicAnswerGenerator
 from grounded_faq_api.providers import ProviderError
 from grounded_faq_api.storage import SQLiteConversationStore
@@ -98,6 +99,22 @@ async def test_followup_rewrite_and_nonstreaming_response(tmp_path):
     await chat.answer(token, "When does delivery arrive?")
     await chat.answer(token, "Then what?")
     assert retriever.queries[-1].startswith("When does delivery arrive?")
+
+
+@pytest.mark.asyncio
+async def test_rewriter_does_not_match_english_cues_inside_words():
+    rewriter = HistoryQueryRewriter()
+    history = [
+        Message(
+            id="message-1",
+            role="user",
+            content="What is the return window?",
+            created_at=datetime.now(UTC),
+        )
+    ]
+    assert await rewriter.rewrite("Can I pay with a card or transfer?", history) == (
+        "Can I pay with a card or transfer?"
+    )
 
 
 @pytest.mark.asyncio

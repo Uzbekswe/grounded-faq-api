@@ -2,7 +2,11 @@
 
 An independently authored, evidence-grounded FAQ RAG API. It exposes a small FastAPI surface, stores anonymous conversations in bounded SQLite, retrieves fictional bilingual e-commerce FAQ evidence from Chroma, and streams answers from local Ollama by default.
 
+![Grounded FAQ RAG illustration](docs/assets/grounded-rag-cover.png)
+
 There is no custom frontend. FastAPI’s generated `/docs`, JSON endpoint, SSE endpoint, and curl examples are the intended interface. The included FAQ policies are fictional demo content and are not advice from a real business.
+
+This is a repository-only portfolio project: there is no hosted demo or recording. It is intended for local/private deployment and is not safe for direct public internet exposure without additional authentication, abuse protection, observability, and provider controls.
 
 ## Architecture
 
@@ -19,6 +23,8 @@ flowchart LR
 ```
 
 The service keeps the user’s original message, derives a separate retrieval query for context-dependent follow-ups, filters evidence by similarity, and never asks a generator to answer an out-of-scope question.
+
+The architecture and request-flow Mermaid diagram above is the technical source of truth. The generated images in `docs/assets/` are decorative documentation aids, not implementation diagrams.
 
 ## Quick start on macOS
 
@@ -93,6 +99,10 @@ make docker-build
 ```
 
 The test suite uses deterministic fake providers and never requires a cloud key. Live Ollama quality results are recorded separately in `docs/evaluation.md`; OpenAI quality remains unverified until a local key is supplied.
+
+![Local Ollama on an Apple Silicon laptop](docs/assets/local-ollama-mac.png)
+
+Feature scope is frozen after the documented evaluation, verification, and repository-hygiene gates pass. Future changes should improve evidence or reliability rather than add product surface.
 
 ## Docker
 

@@ -36,7 +36,7 @@ class OllamaProvider:
 
     async def health(self) -> list[str]:
         try:
-            async with httpx.AsyncClient(base_url=self.base_url, timeout=1.5) as client:
+            async with httpx.AsyncClient(base_url=self.base_url, timeout=5.0) as client:
                 response = await client.get("/api/tags")
                 response.raise_for_status()
                 payload = response.json()
@@ -106,6 +106,7 @@ class OllamaProvider:
                         "messages": messages,
                         "stream": True,
                         "think": False,
+                        "options": {"temperature": 0},
                     },
                 ) as response:
                     response.raise_for_status()

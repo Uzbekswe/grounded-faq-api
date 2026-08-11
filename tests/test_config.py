@@ -10,6 +10,7 @@ def test_ollama_defaults_are_local_and_safe(tmp_path: Path) -> None:
     assert settings.ai_provider == "ollama"
     assert settings.resolved_chat_model == "qwen3:1.7b"
     assert settings.resolved_embedding_model == "qwen3-embedding:0.6b"
+    assert settings.similarity_threshold == 0.5
     assert settings.is_provider_configured
     assert settings.missing_configuration == []
 
