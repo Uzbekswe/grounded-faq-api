@@ -1,0 +1,48 @@
+{"question":"How do I create an account?","answer":"Choose Create account, enter an email and password, and confirm the verification email.","language":"en","category":"account"}
+{"question":"계정은 어떻게 만드나요?","answer":"계정 만들기를 선택하고 이메일과 비밀번호를 입력한 뒤 인증 이메일을 확인하세요.","language":"ko","category":"account"}
+{"question":"How do I close my account?","answer":"Open Account settings, choose Close account, and confirm after reviewing the data deletion notice.","language":"en","category":"account"}
+{"question":"계정을 어떻게 탈퇴하나요?","answer":"계정 설정에서 계정 탈퇴를 선택하고 데이터 삭제 안내를 확인한 뒤 완료하세요.","language":"ko","category":"account"}
+{"question":"How can I reset my password?","answer":"Select Forgot password on the sign-in screen and use the reset link sent to your email.","language":"en","category":"account"}
+{"question":"비밀번호를 어떻게 재설정하나요?","answer":"로그인 화면에서 비밀번호 찾기를 선택하고 이메일로 받은 재설정 링크를 사용하세요.","language":"ko","category":"account"}
+{"question":"How do I place an order?","answer":"Add an item to the basket, review the details, choose delivery and payment, then select Place order.","language":"en","category":"orders"}
+{"question":"주문은 어떻게 하나요?","answer":"상품을 장바구니에 담고 내용을 확인한 다음 배송지와 결제를 선택해 주문하기를 누르세요.","language":"ko","category":"orders"}
+{"question":"Can I cancel an order?","answer":"You can request cancellation from Order history while the order is still preparing for shipment.","language":"en","category":"orders"}
+{"question":"주문을 취소할 수 있나요?","answer":"상품이 배송 준비 중일 때 주문 내역에서 취소를 요청할 수 있습니다.","language":"ko","category":"orders"}
+{"question":"Where can I see my order status?","answer":"Open Order history and select an order to see its current status and timeline.","language":"en","category":"orders"}
+{"question":"주문 상태는 어디서 확인하나요?","answer":"주문 내역을 열고 주문을 선택하면 현재 상태와 진행 기록을 확인할 수 있습니다.","language":"ko","category":"orders"}
+{"question":"Which payment methods are supported?","answer":"The demo accepts card payments and bank transfer; the available choices appear at checkout.","language":"en","category":"payments"}
+{"question":"어떤 결제 수단을 지원하나요?","answer":"이 데모는 카드 결제와 계좌이체를 지원하며 결제 단계에서 가능한 방법이 표시됩니다.","language":"ko","category":"payments"}
+{"question":"What should I do if payment fails?","answer":"Check the payment details, try the transaction again, or choose another method at checkout.","language":"en","category":"payments"}
+{"question":"결제가 실패하면 어떻게 하나요?","answer":"결제 정보를 확인하고 다시 시도하거나 결제 단계에서 다른 방법을 선택하세요.","language":"ko","category":"payments"}
+{"question":"Can I get an invoice?","answer":"Open the completed order and select Download invoice when the invoice is available.","language":"en","category":"payments"}
+{"question":"영수증을 받을 수 있나요?","answer":"완료된 주문을 열고 영수증을 사용할 수 있을 때 영수증 다운로드를 선택하세요.","language":"ko","category":"payments"}
+{"question":"How long does delivery take?","answer":"Standard delivery usually takes three to five business days after dispatch.","language":"en","category":"shipping"}
+{"question":"배송은 얼마나 걸리나요?","answer":"일반 배송은 발송 후 영업일 기준 3~5일 정도 걸립니다.","language":"ko","category":"shipping"}
+{"question":"How do I track a shipment?","answer":"Open Order history and select Track shipment after a tracking number is assigned.","language":"en","category":"shipping"}
+{"question":"배송을 어떻게 추적하나요?","answer":"운송장 번호가 발급되면 주문 내역에서 배송 추적을 선택하세요.","language":"ko","category":"shipping"}
+{"question":"Can I change the delivery address?","answer":"Change the address from the order details before the package enters dispatch processing.","language":"en","category":"shipping"}
+{"question":"배송 주소를 바꿀 수 있나요?","answer":"상품이 발송 처리되기 전에 주문 상세에서 배송 주소를 변경하세요.","language":"ko","category":"shipping"}
+{"question":"What is the return window?","answer":"A return request must be submitted within fourteen calendar days of delivery.","language":"en","category":"returns"}
+{"question":"반품 신청 기간은 언제까지인가요?","answer":"반품 신청은 상품을 받은 날부터 달력일 기준 14일 안에 제출해야 합니다.","language":"ko","category":"returns"}
+{"question":"How do I request a return?","answer":"Open the order, choose Request return, select a reason, and follow the packing instructions.","language":"en","category":"returns"}
+{"question":"반품은 어떻게 신청하나요?","answer":"주문을 열고 반품 신청을 선택한 뒤 사유를 고르고 포장 안내를 따르세요.","language":"ko","category":"returns"}
+{"question":"Can I exchange an item?","answer":"Choose Exchange from the order details if the item is eligible and the replacement is in stock.","language":"en","category":"returns"}
+{"question":"상품을 교환할 수 있나요?","answer":"상품이 대상이고 교환 상품 재고가 있으면 주문 상세에서 교환을 선택하세요.","language":"ko","category":"returns"}
+{"question":"When will a refund arrive?","answer":"After the return is approved, the refund is sent to the original payment method within five business days.","language":"en","category":"refunds"}
+{"question":"환불은 언제 받을 수 있나요?","answer":"반품이 승인되면 영업일 기준 5일 안에 원래 결제 수단으로 환불됩니다.","language":"ko","category":"refunds"}
+{"question":"What if my item arrives damaged?","answer":"Photograph the package and item, then contact support from the order details within two days.","language":"en","category":"support"}
+{"question":"상품이 파손되어 도착하면 어떻게 하나요?","answer":"포장과 상품을 촬영한 뒤 이틀 안에 주문 상세에서 지원팀에 문의하세요.","language":"ko","category":"support"}
+{"question":"How long is the product warranty?","answer":"Demo products include a twelve-month warranty from the delivery date unless the product page says otherwise.","language":"en","category":"warranty"}
+{"question":"상품 보증 기간은 얼마인가요?","answer":"데모 상품은 상품 페이지에 다른 안내가 없으면 배송일로부터 12개월 보증을 제공합니다.","language":"ko","category":"warranty"}
+{"question":"How are digital products delivered?","answer":"A download link appears in the completed order and is also sent to the account email.","language":"en","category":"digital"}
+{"question":"디지털 상품은 어떻게 받나요?","answer":"완료된 주문에 다운로드 링크가 표시되고 계정 이메일로도 전송됩니다.","language":"ko","category":"digital"}
+{"question":"How is my personal data used?","answer":"The demo uses account data to provide orders, delivery, support, and requested notifications.","language":"en","category":"privacy"}
+{"question":"개인정보는 어떻게 사용되나요?","answer":"이 데모는 주문, 배송, 지원, 요청한 알림을 제공하는 데 계정 정보를 사용합니다.","language":"ko","category":"privacy"}
+{"question":"When is support available?","answer":"Support answers messages Monday through Friday from 09:00 to 18:00 local time.","language":"en","category":"support"}
+{"question":"지원팀은 언제 운영하나요?","answer":"지원팀은 현지 시간 기준 월요일부터 금요일 09:00~18:00에 문의에 답합니다.","language":"ko","category":"support"}
+{"question":"How do I use a discount code?","answer":"Enter the code in the basket before payment and select Apply to see the updated total.","language":"en","category":"discounts"}
+{"question":"할인 코드는 어떻게 사용하나요?","answer":"결제 전에 장바구니에 코드를 입력하고 적용을 선택하면 변경된 금액이 표시됩니다.","language":"ko","category":"discounts"}
+{"question":"How do gift cards work?","answer":"Enter a gift-card code at checkout; any remaining balance stays available for a later order.","language":"en","category":"gift-cards"}
+{"question":"기프트카드는 어떻게 사용하나요?","answer":"결제 단계에서 기프트카드 코드를 입력하며 남은 잔액은 다음 주문에 사용할 수 있습니다.","language":"ko","category":"gift-cards"}
+{"question":"Can I receive a stock alert?","answer":"Select Notify me on an unavailable product page to receive an email when stock returns.","language":"en","category":"inventory"}
+{"question":"재입고 알림을 받을 수 있나요?","answer":"재고가 없는 상품 페이지에서 알림 받기를 선택하면 재입고 시 이메일을 받습니다.","language":"ko","category":"inventory"}
